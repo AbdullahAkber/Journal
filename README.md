@@ -1,8 +1,6 @@
 # Journal
 
-A private record of one student's achievements and experiences, kept month by month so that nothing gets lost by the time university applications come around.
-
-Entries cover things like competitions entered and results, leadership roles, projects, internships, volunteering, awards, and short reflections on what each experience taught him. Supporting files (certificates, logs, screenshots, drafts) sit alongside the entries for the month they belong to.
+Entries cover things like competitions entered and results, leadership roles, projects, internships, volunteering, awards, and short reflections on what each experience taught me. Supporting files (certificates, logs, screenshots, drafts) sit alongside the entries for the month they belong to.
 
 ## How it's organised
 
