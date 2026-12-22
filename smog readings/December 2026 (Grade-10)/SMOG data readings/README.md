@@ -20,10 +20,3 @@ Daily smog and weather readings for DHA Phase 6, Lahore, covering 1 to 21 Decemb
 ## Columns
 
 PM2.5 and PM10 are daily averages in µg/m³, plus the highest single hour of PM2.5. US AQI is the US EPA index worked out from the daily PM2.5 average. Weather columns give the day's maximum and minimum temperature (°C), average humidity, total rain (mm), average wind (km/h) and sky conditions.
-
-## Source
-
-- Smog: CAMS atmospheric model via the [Open-Meteo Air Quality API](https://open-meteo.com/en/docs/air-quality-api), for 31.47° N, 74.46° E.
-- Weather: [Open-Meteo Historical Forecast API](https://open-meteo.com/en/docs/historical-forecast-api).
-
-These are model estimates, not measurements from a sensor in DHA. They follow the day-to-day pattern well, but on the heaviest smog days they read lower than the Punjab EPA's DHA Phase 6 monitoring station.
