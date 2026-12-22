@@ -49,6 +49,3 @@ November was the worst month on average. The single worst day was 3 December, du
 - [November 2026 (Grade-10) / SMOG data readings](./November%202026%20%28Grade-10%29/SMOG%20data%20readings)
 - [December 2026 (Grade-10) / SMOG data readings](./December%202026%20%28Grade-10%29/SMOG%20data%20readings)
 
-## Source
-
-Smog figures come from the CAMS atmospheric model via the [Open-Meteo Air Quality API](https://open-meteo.com/en/docs/air-quality-api), and weather from the [Open-Meteo Historical Forecast API](https://open-meteo.com/en/docs/historical-forecast-api), for 31.47° N, 74.46° E. These are model estimates, not sensor measurements: on the heaviest smog days they read lower than the Punjab EPA's DHA Phase 6 station. Pakistan's 24-hour PM2.5 limit is 35 µg/m³. December covers 1 to 21 December only, and 21 December is a partial day.
